@@ -1,5 +1,3 @@
-import { UserCircle } from "lucide-react";
-
 import { DashboardPage } from "@/src/components/dashboard/ui/dashboard-page";
 import { DashboardPageHeader } from "@/src/components/dashboard/ui/dashboard-page-header";
 import { DashboardCard } from "@/src/components/dashboard/ui/dashboard-card";
