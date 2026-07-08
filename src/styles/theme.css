@@ -1,0 +1,32 @@
+:root {
+  /* Brand */
+  --color-primary: #102b6a;
+  --color-gold: #d8a021;
+  --color-background: #fcfaf7;
+
+  /* Text */
+  --color-text: #1d2939;
+  --color-text-muted: #667085;
+
+  /* Borders */
+  --color-border: #eaecf0;
+
+  /* Surfaces */
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8f9fb;
+
+  /* Status */
+  --color-success: #12b76a;
+  --color-warning: #f79009;
+  --color-danger: #f04438;
+
+  /* Radius */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+
+  /* Container */
+  --container-width: 1280px;
+}
